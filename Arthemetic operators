@@ -1,0 +1,11 @@
+#Artgemetic Operators
+a = 12
+b = 2
+c = a+b
+print("sum is:",c)
+d = a-b
+print("The sun is:",d)
+e = a*b
+print("sum is:",e)
+f = a/b
+print("the sum is:",f)
